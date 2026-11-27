@@ -1,0 +1,29 @@
+{
+  "placeholder_rows_by_label_synth_train": {
+    "ORDER": 85,
+    "ACCOUNT": 33,
+    "REFUND": 9,
+    "DELIVERY": 6
+  },
+  "rows_with_shot_by_label_synth_train": {},
+  "synth_val": {
+    "word_oov_rate": 0.05687203791469194,
+    "nn_similarity_to_synth_train_mean": 0.6931694635026232,
+    "nn_similarity_to_synth_train_median": 0.6917518259278957
+  },
+  "real_dev": {
+    "word_oov_rate": 0.8287888395688016,
+    "nn_similarity_to_synth_train_mean": 0.243060088909416,
+    "nn_similarity_to_synth_train_median": 0.2346487031029882
+  },
+  "real_test": {
+    "word_oov_rate": 0.8099787685774947,
+    "nn_similarity_to_synth_train_mean": 0.24885945828881803,
+    "nn_similarity_to_synth_train_median": 0.2319255171716369
+  },
+  "synth_test": {
+    "word_oov_rate": 0.04307974335472044,
+    "nn_similarity_to_synth_train_mean": 0.7137155854894452,
+    "nn_similarity_to_synth_train_median": 0.7238507865706805
+  }
+}

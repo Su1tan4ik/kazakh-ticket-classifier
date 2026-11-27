@@ -1,0 +1,44 @@
+﻿text_kk,category,status,predicted,confidence,was_correct,source,collected_on,model
+толем отпей жатыр,PAYMENT,CLEAR,PAYMENT,0.9973052704085287,yes,feedback_authored,2026-11-01,model.joblib
+калай толесе болады,PAYMENT,CLEAR,PAYMENT,0.6155657664466834,yes,feedback_authored,2026-11-01,model.joblib
+тапсырысым келмей жатыр,DELIVERY,CLEAR,ORDER,0.8945925960630816,no,feedback_authored,2026-11-01,model.joblib
+шотымды калай жабады,ACCOUNT,CLEAR,ACCOUNT,0.3429436698521384,yes,feedback_authored,2026-11-01,model.joblib
+й,,OUT_OF_SCOPE,ACCOUNT,0.298429426483104,no,feedback_authored,2026-11-01,model.joblib
+акшам жок болып кетти,PAYMENT,CLEAR,ACCOUNT,0.3611575421747666,no,feedback_authored,2026-11-24,model_final.joblib
+зазаказым 3 кун бурын келу керек етын,DELIVERY,CLEAR,ACCOUNT,0.48132630209541954,no,feedback_authored,2026-11-24,model_final.joblib
+заказым 3 кун бурын келу керек етын,DELIVERY,CLEAR,DELIVERY,0.9311695660989895,yes,feedback_authored,2026-11-24,model_final.joblib
+приложенияда заказ келды деп тур бырак затапрсырыс али келмеды,ORDER,CLEAR,ACCOUNT,0.647783453989112,no,feedback_authored,2026-11-24,model_final.joblib
+акшамды 2 рет списать етты,PAYMENT,CLEAR,REFUND,0.5754390311866232,no,feedback_authored,2026-11-24,model_final.joblib
+тапсырысты кайта откызып акшамды кайтаргым келеды,REFUND,CLEAR,REFUND,0.8602625794514724,yes,feedback_authored,2026-11-24,model_final.joblib
+"заказым кайда калды, неделя болды",ORDER,CLEAR,ACCOUNT,0.533759557083393,no,feedback_authored,2026-11-24,model_final.joblib
+заказды отменить етсем болама,ORDER,CLEAR,ACCOUNT,0.3728045831162274,no,feedback_authored,2026-11-24,model_final.joblib
+"заказымды изменить еткым келеды, размер дурыс емес",ORDER,CLEAR,ACCOUNT,0.3747175301905501,no,feedback_authored,2026-11-24,model_final.joblib
+"тапсырыс оформить ете алмай жатырмын, ошибка шыгады",ORDER,CLEAR,ORDER,0.44778974434477253,yes,feedback_authored,2026-11-24,model_final.joblib
+заказым отправлен деп тур бирак ешнарсе жок,ORDER,CLEAR,ORDER,0.6892233212776993,yes,feedback_authored,2026-11-24,model_final.joblib
+доставка канша турады Караганды ға,DELIVERY,CLEAR,ACCOUNT,0.39341727452466035,no,feedback_authored,2026-11-24,model_final.joblib
+курьерская доставка бар ма или тек самовывоз,DELIVERY,CLEAR,DELIVERY,0.41950460211844626,yes,feedback_authored,2026-11-24,model_final.joblib
+доставка неше кунде келеди обычно,DELIVERY,CLEAR,ORDER,0.3133028822638322,no,feedback_authored,2026-11-24,model_final.joblib
+"пункт выдачи кай жерде, ближайший",DELIVERY,CLEAR,ACCOUNT,0.5766580602875031,no,feedback_authored,2026-11-24,model_final.joblib
+бесплатная доставка кашан болады,DELIVERY,CLEAR,DELIVERY,0.8919347913367511,yes,feedback_authored,2026-11-24,model_final.joblib
+"оплата отпей жатыр, карта дурыс гой",PAYMENT,CLEAR,PAYMENT,0.39532704361865123,yes,feedback_authored,2026-11-24,model_final.joblib
+деньги екы рет списал болды,PAYMENT,CLEAR,PAYMENT,0.4331582493309193,yes,feedback_authored,2026-11-24,model_final.joblib
+картадан акша кетты бирак заказ жок,PAYMENT,CLEAR,PAYMENT,0.452761920641473,yes,feedback_authored,2026-11-24,model_final.joblib
+каспи голдпен толеуге бола ма,PAYMENT,CLEAR,PAYMENT,0.7703187485507011,yes,feedback_authored,2026-11-24,model_final.joblib
+рассрочкага алуга болама,PAYMENT,CLEAR,ORDER,0.4393885900037294,no,feedback_authored,2026-11-24,model_final.joblib
+"возврат жасадым, акша али келген жок",REFUND,CLEAR,PAYMENT,0.6234138557507568,no,feedback_authored,2026-11-24,model_final.joblib
+возврат канша кунде келеди,REFUND,CLEAR,DELIVERY,0.516080034349458,no,feedback_authored,2026-11-24,model_final.joblib
+"заказ отменился, акшам кашан кайтады",REFUND,CLEAR,REFUND,0.6635216981362528,yes,feedback_authored,2026-11-24,model_final.joblib
+акшаны картага возврат жасайсындар ма,REFUND,CLEAR,REFUND,0.8707878704226265,yes,feedback_authored,2026-11-24,model_final.joblib
+аккаунтка кире алмай жатырмын,ACCOUNT,CLEAR,ACCOUNT,0.9844309581362569,yes,feedback_authored,2026-11-24,model_final.joblib
+"смс код келмей жатыр, уже 2 сагат",ACCOUNT,CLEAR,ACCOUNT,0.6903535394092546,yes,feedback_authored,2026-11-24,model_final.joblib
+"парольды забыл, калай восстановить етем",ACCOUNT,CLEAR,ACCOUNT,0.6702940912438904,yes,feedback_authored,2026-11-24,model_final.joblib
+"регистрация отпейды, номер неверный дейди",ACCOUNT,CLEAR,ACCOUNT,0.9010977711196981,yes,feedback_authored,2026-11-24,model_final.joblib
+аккаунтымды удалить еткым келеды,ACCOUNT,CLEAR,ACCOUNT,0.7516522577714569,yes,feedback_authored,2026-11-24,model_final.joblib
+дзаказым ертен келбугын келеды деп тур бырак али келмеды,ORDER,CLEAR,ORDER,0.8384876776370052,yes,feedback_authored,2026-11-24,model_final.joblib
+доставканын кунын озгертууге болады ма,DELIVERY,CLEAR,DELIVERY,0.740389055954959,yes,feedback_authored,2026-11-24,model_final.joblib
+доставка сынып келды жанасын алгым келеды алде акшаны кайтаргым келеды,REFUND,CLEAR,REFUND,0.6147007306824869,yes,feedback_authored,2026-11-24,model_final.joblib
+тапсырыстын кунын озгертуге болады ма,ORDER,CLEAR,ORDER,0.4650115144526878,yes,feedback_authored,2026-11-24,model_final.joblib
+ме мен паролымлды умытыып калдым,ACCOUNT,CLEAR,ACCOUNT,0.690894319297174,yes,feedback_authored,2026-11-25,model_final.joblib
+неге менын заказым историяда жок,ORDER,CLEAR,ORDER,0.827637710781957,yes,feedback_authored,2026-11-25,model_final.joblib
+тапсырыс шашыылып келлды ддджане куртьер мены ьбоктады оккопмпенсация керек маган,ORDER,CLEAR,ORDER,0.7713655481677008,yes,feedback_authored,2026-11-25,model_final.joblib
+карта аркыолы толей алмай  жатырмын,PAYMENT,CLEAR,PAYMENT,0.64048549176353,yes,feedback_authored,2026-11-25,model_final.joblib

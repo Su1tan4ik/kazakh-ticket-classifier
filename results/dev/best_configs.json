@@ -1,0 +1,122 @@
+{
+  "B0/lr": {
+    "condition": "B0",
+    "model": "lr",
+    "features": "{\"kind\": \"old\", \"min_df\": 2, \"sublinear\": true}",
+    "model_params": "{\"C\": 100, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.9731244329409146,
+    "std_macro_f1": 0.0,
+    "n_splits": 1
+  },
+  "B0/svm": {
+    "condition": "B0",
+    "model": "svm",
+    "features": "{\"kind\": \"old\", \"min_df\": 1, \"sublinear\": false}",
+    "model_params": "{\"C\": 10, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.9789663707290828,
+    "std_macro_f1": 0.0,
+    "n_splits": 1
+  },
+  "B1/lr": {
+    "condition": "B1",
+    "model": "lr",
+    "features": "{\"kind\": \"old\", \"min_df\": 1, \"sublinear\": true}",
+    "model_params": "{\"C\": 1, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.41758882007822684,
+    "std_macro_f1": 0.13866117992177315,
+    "n_splits": 2
+  },
+  "B1/svm": {
+    "condition": "B1",
+    "model": "svm",
+    "features": "{\"kind\": \"old\", \"min_df\": 1, \"sublinear\": true}",
+    "model_params": "{\"C\": 0.1, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.40846688034188033,
+    "std_macro_f1": 0.1477831196581197,
+    "n_splits": 2
+  },
+  "E1/lr": {
+    "condition": "E1",
+    "model": "lr",
+    "features": "{\"kind\": \"new\", \"char_ngram\": [2, 5], \"min_df\": 1, \"fold\": false}",
+    "model_params": "{\"C\": 10, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.49163011695906433,
+    "std_macro_f1": 0.03128654970760236,
+    "n_splits": 2
+  },
+  "E1/svm": {
+    "condition": "E1",
+    "model": "svm",
+    "features": "{\"kind\": \"new\", \"char_ngram\": [2, 5], \"min_df\": 1, \"fold\": true}",
+    "model_params": "{\"C\": 0.1, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.5052254689754689,
+    "std_macro_f1": 0.048281024531024536,
+    "n_splits": 2
+  },
+  "E2/lr": {
+    "condition": "E2",
+    "model": "lr",
+    "features": "{\"kind\": \"old\", \"min_df\": 2, \"sublinear\": true}",
+    "model_params": "{\"C\": 1, \"class_weight\": \"balanced\"}",
+    "real_weight": 5,
+    "mean_macro_f1": 0.4141994478951,
+    "std_macro_f1": 0.04594547964113185,
+    "n_splits": 2
+  },
+  "E2/svm": {
+    "condition": "E2",
+    "model": "svm",
+    "features": "{\"kind\": \"old\", \"min_df\": 2, \"sublinear\": false}",
+    "model_params": "{\"C\": 0.1, \"class_weight\": \"balanced\"}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.43619437686218504,
+    "std_macro_f1": 0.009188506020697818,
+    "n_splits": 2
+  },
+  "E3/lr": {
+    "condition": "E3",
+    "model": "lr",
+    "features": "{\"kind\": \"new\", \"char_ngram\": [3, 5], \"min_df\": 2, \"fold\": false}",
+    "model_params": "{\"C\": 10, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.5578641141141141,
+    "std_macro_f1": 0.07408033033033032,
+    "n_splits": 2
+  },
+  "E3/svm": {
+    "condition": "E3",
+    "model": "svm",
+    "features": "{\"kind\": \"new\", \"char_ngram\": [3, 5], \"min_df\": 2, \"fold\": true}",
+    "model_params": "{\"C\": 1, \"class_weight\": null}",
+    "real_weight": 3,
+    "mean_macro_f1": 0.5438546186789188,
+    "std_macro_f1": 0.0024467511840948752,
+    "n_splits": 2
+  },
+  "E4/lr": {
+    "condition": "E4",
+    "model": "lr",
+    "features": "{\"kind\": \"new\", \"char_ngram\": [3, 5], \"min_df\": 2, \"fold\": true}",
+    "model_params": "{\"C\": 10, \"class_weight\": \"balanced\"}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.3030294866914585,
+    "std_macro_f1": 0.0007542970923252734,
+    "n_splits": 2
+  },
+  "E4/svm": {
+    "condition": "E4",
+    "model": "svm",
+    "features": "{\"kind\": \"new\", \"char_ngram\": [2, 5], \"min_df\": 2, \"fold\": true}",
+    "model_params": "{\"C\": 10, \"class_weight\": null}",
+    "real_weight": 1,
+    "mean_macro_f1": 0.28474025974025974,
+    "std_macro_f1": 0.05097402597402596,
+    "n_splits": 2
+  }
+}

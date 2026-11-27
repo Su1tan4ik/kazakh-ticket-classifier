@@ -1,0 +1,151 @@
+﻿text_kk,category,source
+Қайтарым өтінішін қалай беремін?,REFUND,claude_synthetic_demo
+Қандай төлем тәсілдері бар?,PAYMENT,claude_synthetic_demo
+Ақтөбеге жеткізу бар ма?,DELIVERY,claude_synthetic_demo
+Ақшаны басқа картаға қайтаруға бола ма?,REFUND,claude_synthetic_demo
+Сайттан тапсырыс бере алмай жатырмын,ORDER,claude_synthetic_demo
+Қайтарым мәртебесін қайдан көремін?,REFUND,claude_synthetic_demo
+Демалыс күндері жеткізу жұмыс істей ме?,DELIVERY,claude_synthetic_demo
+Төлемді растау үшін SMS код келмей жатыр,PAYMENT,claude_synthetic_demo
+Төлем неге қабылданбады?,PAYMENT,claude_synthetic_demo
+Шетелдік картамен төлей аламын ба?,PAYMENT,claude_synthetic_demo
+Растау коды келмейді,ACCOUNT,claude_synthetic_demo
+Пункттегі тауар неше күн сақталады?,DELIVERY,claude_synthetic_demo
+Картаны профильге қалай қосамын?,PAYMENT,claude_synthetic_demo
+Жеткізу аймақтарының тізімі бар ма?,DELIVERY,claude_synthetic_demo
+Kaspi Gold картасымен төлеуге бола ма?,PAYMENT,claude_synthetic_demo
+Курьерлік жеткізу қанша уақыт алады?,DELIVERY,claude_synthetic_demo
+"Төлем өтпей жатыр, карта жарамды ғой",PAYMENT,claude_synthetic_demo
+Ақшамды қашан қайтарасыздар?,REFUND,claude_synthetic_demo
+Жедел жеткізу бар ма?,DELIVERY,claude_synthetic_demo
+Тапсырыс расталмады ма? Хабарлама келген жоқ,ORDER,claude_synthetic_demo
+Аккаунтыма кіре алмай жатырмын,ACCOUNT,claude_synthetic_demo
+Төлем кезінде қате шығады,PAYMENT,claude_synthetic_demo
+Тапсырысымның трек-нөмірі қайда?,ORDER,claude_synthetic_demo
+Тапсырысымның мәртебесін қалай тексеремін?,ORDER,claude_synthetic_demo
+Электрондық поштамды ауыстырғым келеді,ACCOUNT,claude_synthetic_demo
+Тапсырысымның жеткізілу күнін өзгертуге бола ма?,ORDER,claude_synthetic_demo
+доставка бар ма Қостанайға,DELIVERY,claude_synthetic_demo
+"Тауар ұнамады, ақшамды қайтарып беріңіздер",REFUND,claude_synthetic_demo
+Қайтарым қанша күн алады?,REFUND,claude_synthetic_demo
+Тапсырысымды қайта рәсімдегім келеді,ORDER,claude_synthetic_demo
+акаунтка кире алмаймын,ACCOUNT,claude_synthetic_demo
+Төлемнің чегін қайдан аламын?,PAYMENT,claude_synthetic_demo
+"Тапсырысымда қате тауар көрсетілген, түзетуге бола ма?",ORDER,claude_synthetic_demo
+Профильдегі атымды өзгертуге бола ма?,ACCOUNT,claude_synthetic_demo
+Екі аккаунтымды біріктіруге бола ма?,ACCOUNT,claude_synthetic_demo
+Курьер нешеге дейін жұмыс істейді?,DELIVERY,claude_synthetic_demo
+тапсырысым кайда калды,ORDER,claude_synthetic_demo
+Төлем сілтемесі ашылмай жатыр,PAYMENT,claude_synthetic_demo
+Төлем өтпей жатыр,PAYMENT,claude_synthetic_demo
+"Тауарды қайтардым, ақшасы әлі түскен жоқ",REFUND,claude_synthetic_demo
+"Тауарды қайтарсам, ақшамды қанша уақытта аламын?",REFUND,claude_synthetic_demo
+Тапсырысымды қалай болдырмауға болады?,ORDER,claude_synthetic_demo
+Логин есімде жоқ,ACCOUNT,claude_synthetic_demo
+Доставка Алматы ішінде қанша күн?,DELIVERY,claude_synthetic_demo
+"Заказым кешігіп жатыр, үш күн болды",ORDER,claude_synthetic_demo
+Картамнан ақша екі рет алынды,PAYMENT,claude_synthetic_demo
+Ақшаның бір бөлігін ғана қайтардыңыздар,REFUND,claude_synthetic_demo
+Басқа телефоннан аккаунтқа кіре алмаймын,ACCOUNT,claude_synthetic_demo
+Қайтарылған ақша неге әлі жоқ?,REFUND,claude_synthetic_demo
+Ақаулы тауар үшін ақшамды қайтарғым келеді,REFUND,claude_synthetic_demo
+"Оплата өтпеді, не істеймін?",PAYMENT,claude_synthetic_demo
+Профиль деректерін қалай өңдеймін?,ACCOUNT,claude_synthetic_demo
+Астанаға ертеңге дейін жеткізе аласыздар ма?,DELIVERY,claude_synthetic_demo
+Ақша екі рет шегерілді,PAYMENT,claude_synthetic_demo
+Тіркелу кезінде қате шығады,ACCOUNT,claude_synthetic_demo
+Жеке кабинетке кіру мүмкін емес,ACCOUNT,claude_synthetic_demo
+Қайтарымды неге қабылдамадыңыздар?,REFUND,claude_synthetic_demo
+Аккаунттан қалай шығамын?,ACCOUNT,claude_synthetic_demo
+Ірі тауарларды жеткізу қалай жүзеге асады?,DELIVERY,claude_synthetic_demo
+Профильдегі хабарландыру баптауларын қалай өзгертемін?,ACCOUNT,claude_synthetic_demo
+Төлем сомасы дұрыс емес есептелген,PAYMENT,claude_synthetic_demo
+Шымкентке жеткізу неше күн алады?,DELIVERY,claude_synthetic_demo
+Ақшаны толық қайтарасыздар ма?,REFUND,claude_synthetic_demo
+Ақшаны қайтару шарттары қандай?,REFUND,claude_synthetic_demo
+Қолма-қол ақшамен төлеуге бола ма?,PAYMENT,claude_synthetic_demo
+"Ақша картадан кетті, бірақ төлем сәтсіз деп тұр",PAYMENT,claude_synthetic_demo
+"Тапсырысым жойылды, ақшам қашан қайтарылады?",REFUND,claude_synthetic_demo
+Телефон нөмірімді қалай өзгертемін?,ACCOUNT,claude_synthetic_demo
+Жеткізу уақытын өзім таңдай аламын ба?,DELIVERY,claude_synthetic_demo
+Тапсырыстағы мекенжайды ауыстыруға бола ма?,ORDER,claude_synthetic_demo
+Ақша қайтару үшін қандай құжат керек?,REFUND,claude_synthetic_demo
+Ақшаны қайтаруды қалай рәсімдеймін?,REFUND,claude_synthetic_demo
+Тапсырыс беру кезінде қате шығады,ORDER,claude_synthetic_demo
+Тапсырысымнан бір тауарды алып тастағым келеді,ORDER,claude_synthetic_demo
+Жеткизу канша турады,DELIVERY,claude_synthetic_demo
+Тапсырысты болдырмау керек,ORDER,claude_synthetic_demo
+Кіру кезінде қате шығып тұр,ACCOUNT,claude_synthetic_demo
+"Возврат жасадым, ақша әлі жоқ",REFUND,claude_synthetic_demo
+Тапсырыс қалай беремін?,ORDER,claude_synthetic_demo
+Картам қабылданбай жатыр,PAYMENT,claude_synthetic_demo
+Ақшаны қолма-қол қайтара аласыздар ма?,REFUND,claude_synthetic_demo
+Қайтарым өтінішім қаралды ма?,REFUND,claude_synthetic_demo
+Тапсырысымды қалай қадағалаймын?,ORDER,claude_synthetic_demo
+Ақшам он күннен бері қайтпай жатыр,REFUND,claude_synthetic_demo
+Құпия сөзді ұмытып қалдым,ACCOUNT,claude_synthetic_demo
+Акшамды кайтарыныздаршы,REFUND,claude_synthetic_demo
+Құпия сөзді қалай ауыстырамын?,ACCOUNT,claude_synthetic_demo
+Тауарды пошта арқылы жібересіздер ме?,DELIVERY,claude_synthetic_demo
+"Тапсырыс нөмірі [ORDER_ID], қазір қай жерде?",ORDER,claude_synthetic_demo
+Қайтарым сомасы толық емес келді,REFUND,claude_synthetic_demo
+"SMS код келмей жатыр, кіре алмаймын",ACCOUNT,claude_synthetic_demo
+Жеткізу мерзімі әдетте қанша?,DELIVERY,claude_synthetic_demo
+Мекенжайымды профильде өзгерткім келеді,ACCOUNT,claude_synthetic_demo
+"Тапсырысым әлі келмеді, не болып жатыр?",ORDER,claude_synthetic_demo
+Ақша возвраты қанша күн алады?,REFUND,claude_synthetic_demo
+Аккаунтымды біреу бұзып кірген сияқты,ACCOUNT,claude_synthetic_demo
+Шетелге жеткізу бар ма?,DELIVERY,claude_synthetic_demo
+Кеше берген тапсырысымды өзгерткім келеді,ORDER,claude_synthetic_demo
+Аккаунтым бұғатталып қалды,ACCOUNT,claude_synthetic_demo
+Тапсырысым жіберілді ме?,ORDER,claude_synthetic_demo
+Пункттен өзім алып кетуге бола ма?,DELIVERY,claude_synthetic_demo
+Тапсырысқа тағы бір тауар қосуға бола ма?,ORDER,claude_synthetic_demo
+Қала сыртына жеткізу бағасы қандай?,DELIVERY,claude_synthetic_demo
+Туған күнімді профильде өзгерту керек,ACCOUNT,claude_synthetic_demo
+Жеткізу ақысы да қайтарыла ма?,REFUND,claude_synthetic_demo
+Тапсырысым қайда?,ORDER,claude_synthetic_demo
+Қандай жеткізу тәсілдері бар?,DELIVERY,claude_synthetic_demo
+Заказым қай жерде екенін білгім келеді,ORDER,claude_synthetic_demo
+Тапсырыс әдетте қанша күнде жетеді?,DELIVERY,claude_synthetic_demo
+Курьерге картамен төлеуге бола ма?,PAYMENT,claude_synthetic_demo
+Тегін жеткізу қандай жағдайда болады?,DELIVERY,claude_synthetic_demo
+Сатып алған тауарым әлі жолда ма?,ORDER,claude_synthetic_demo
+Сақталған картаны қалай өшіремін?,PAYMENT,claude_synthetic_demo
+Жеткізу ақылы ма?,DELIVERY,claude_synthetic_demo
+"Ақшаны қайтаруға келісім бердіңіздер, қашан түседі?",REFUND,claude_synthetic_demo
+Жеткізу кезінде тауарды тексеруге бола ма?,DELIVERY,claude_synthetic_demo
+Пароль дұрыс емес деп шығады,ACCOUNT,claude_synthetic_demo
+"Ақша шешілді, бірақ тапсырыс жасалмады",PAYMENT,claude_synthetic_demo
+Жеткізу қанша тұрады?,DELIVERY,claude_synthetic_demo
+Тіркелгенде хат келмеді,ACCOUNT,claude_synthetic_demo
+Курьер тапсырысымды әкелмеді,ORDER,claude_synthetic_demo
+Аккаунтымды қалай жоямын?,ACCOUNT,claude_synthetic_demo
+"Заказды отмена жасау керек, қалай істеймін?",ORDER,claude_synthetic_demo
+Тапсырысымды ертеңге ауыстыруға бола ма?,ORDER,claude_synthetic_demo
+Жаңа аккаунт қалай ашамын?,ACCOUNT,claude_synthetic_demo
+Кешкі уақытта жеткізу бола ма?,DELIVERY,claude_synthetic_demo
+Аккаунтты уақытша өшіруге бола ма?,ACCOUNT,claude_synthetic_demo
+"Ақша картаға қайтарыла ма, әлде басқа жолмен бе?",REFUND,claude_synthetic_demo
+Apple Pay арқылы төлеуге бола ма?,PAYMENT,claude_synthetic_demo
+толем отпей жатыр,PAYMENT,claude_synthetic_demo
+"Ақшам қайтарылды деп хабарлама келді, бірақ шотыма түспеді",REFUND,claude_synthetic_demo
+Тіркелу үшін не керек?,ACCOUNT,claude_synthetic_demo
+"Төлем расталмады, бірақ ақша кетті",PAYMENT,claude_synthetic_demo
+"Төлем жасалды ма, тексеріп беріңізші",PAYMENT,claude_synthetic_demo
+"Тапсырыс бергеніме бір апта болды, әлі ешнәрсе жоқ",ORDER,claude_synthetic_demo
+Пункттегі терминал арқылы төлем өтпеді,PAYMENT,claude_synthetic_demo
+Құпиясөзді қалпына келтіру сілтемесі жұмыс істемейді,ACCOUNT,claude_synthetic_demo
+Есептік жазбамды қалай жоямын?,ACCOUNT,claude_synthetic_demo
+Беру пункттері қайда орналасқан?,DELIVERY,claude_synthetic_demo
+Тауарды алғанда жеке куәлік керек пе?,DELIVERY,claude_synthetic_demo
+Валютамен төлей аламын ба?,PAYMENT,claude_synthetic_demo
+"Екі рет төлеп қойдым, артығын қайтарыңыз",PAYMENT,claude_synthetic_demo
+Несиеге рәсімдеуге бола ма?,PAYMENT,claude_synthetic_demo
+Ауылға жеткізесіздер ме?,DELIVERY,claude_synthetic_demo
+"Екі бірдей тапсырыс беріп қойдым, біреуін болдырмаңызшы",ORDER,claude_synthetic_demo
+Менің заказым қашан келеді?,ORDER,claude_synthetic_demo
+Бас тартқан тапсырысымның ақшасы қашан түседі?,REFUND,claude_synthetic_demo
+Бөліп төлеу бар ма?,PAYMENT,claude_synthetic_demo
+"Сатып алғаныма 14 күн болды, ақшаны қайтаруға бола ма?",REFUND,claude_synthetic_demo
+Постаматтан алуға бола ма?,DELIVERY,claude_synthetic_demo
